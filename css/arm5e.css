@@ -22,7 +22,8 @@
 }
 @font-face {
   font-family: "bookAntiquaBold";
-  src: url("../assets/fonts/book-antiqua-bold.ttf") format("truetype"),
+  src:
+    url("../assets/fonts/book-antiqua-bold.ttf") format("truetype"),
     url("../assets/fonts/book-antiqua-bold.woff2") format("woff2");
   font-weight: 700;
 }
@@ -308,8 +309,6 @@ label,
 .journal-sheet .window-content {
   padding: 0;
   overflow-x: hidden;
-  background: var(--parchment);
-  color: var(--arm5e-c-black);
 }
 
 /* Dialog footer/buttons bg */
@@ -570,7 +569,9 @@ h3.dice-msg {
   height: 100%;
   background-color: var(--arm5e-c-conflict);
   background-size: 18px 18px;
-  box-shadow: inset 0 2px 8px rgba(255, 255, 255, 0.5), inset -1px -1px 0 rgba(0, 0, 0, 0.2);
+  box-shadow:
+    inset 0 2px 8px rgba(255, 255, 255, 0.5),
+    inset -1px -1px 0 rgba(0, 0, 0, 0.2);
   border-radius: var(--radius-small);
 }
 .arm5e .sanatorium .progressbar-red .progressbar-inner {
@@ -992,7 +993,9 @@ input[type="checkbox"].tiny-checkbox:checked::before {
 .enchantment,
 .planning-options,
 .details {
-  transition: opacity 0.6s ease-in-out, max-height 0.6s ease-in-out;
+  transition:
+    opacity 0.6s ease-in-out,
+    max-height 0.6s ease-in-out;
   opacity: 1;
   max-height: 3800px;
 }
@@ -1043,7 +1046,9 @@ body .locked-tooltip.covenant-tooltip {
   overflow-wrap: break-word;
   visibility: hidden;
   opacity: 0;
-  transition: visibility 0s 500ms, opacity 500ms;
+  transition:
+    visibility 0s 500ms,
+    opacity 500ms;
   text-align: left;
 }
 
@@ -1444,7 +1449,6 @@ p.notes {
   font-family: var(--font-book);
   font-weight: 100;
   font-size: 9pt;
-  color: var(--arm5e-c-black);
 }
 
 a.header-button.configure-sheet,
@@ -1750,89 +1754,14 @@ span.player-name {
 
 /*journal stuff */
 
-.system-arm5e .journal-entry-page h1 {
-  font-family: var(--font-header);
-  font-size: 24pt;
-  color: var(--arm5e-c-black);
-}
-
-.system-arm5e .journal-entry-page h2 {
-  font-family: var(--font-header);
-  font-size: 16pt;
-  color: var(--arm5e-c-black);
-}
-
-.system-arm5e .journal-entry-page h3 {
-  font-family: var(--font-header);
-  font-size: 15pt;
-  color: var(--arm5e-c-black);
-  border-bottom: 1px solid var(--color-warm-3);
-}
-
-.system-arm5e .journal-entry-page h4 {
-  font-family: var(--font-header);
-  font-size: 14pt;
-  color: var(--arm5e-c-black);
-  border-bottom: 1px solid var(--color-warm-3);
-}
-
-.system-arm5e .journal-entry-page h5 {
-  font-family: var(--font-header);
-  font-size: 13pt;
-  color: var(--arm5e-c-black);
-  border-bottom: 1px solid var(--color-warm-3);
-}
-
-.system-arm5e .journal-entry-page h6 {
-  font-family: var(--font-header);
-  font-size: 12pt;
-  color: var(--arm5e-c-black);
-}
-
 .system-arm5e .journal-entry-page strong {
   font-weight: bold;
 }
 
-.system-arm5e .journal-entry-page code,
-.system-arm5e .journal-entry-page code.block {
-  display: block;
-  padding: 0.5rem;
-  margin: initial;
-  color: black;
-  background-color: rgba(0, 0, 0, 0.2);
-}
-
-.journal-sheet .journal-sidebar {
-  background: var(--parchment);
-  color: var(--arm5e-c-black);
-}
-
-.journal-sidebar search {
-  background: black;
-  border-radius: var(--radius-sm);
-  opacity: 0.5;
-}
-
-.sheet.journal-entry .journal-entry-content {
-  flex: 1;
-  height: 100%;
-  background: var(--parchment);
-  border: 2px solid var(--arm5e-c-black);
-  border-radius: 6px 0 0 0;
-  color: var(--arm5e-c-black);
-}
-
-/* .journal-sheet .journal-header { */
-/* background: var(--parchment); */
-/* } */
-
 .journal-sheet .journal-header .title {
   margin: 0;
-  background: rgba(0, 0, 0, 0.1);
-
   font-size: var(--font-size-32);
   font-family: var(--font-header);
-  color: var(--arm5e-c-black);
   font-weight: 500;
   height: 50px;
   line-height: 50px;
@@ -1842,20 +1771,8 @@ span.player-name {
 /* Removed duplicate .journal-entry-page definition - consolidated above at line ~788 */
 /* Child selectors inherit font-family from parent */
 
-/* .journal-entry-page h4 {
-  font-size: 16pt;
-} */
-
-.theme-dark .journal-entry-page .editor.prosemirror {
-  /* font-size: 16px; */
-  background: var(--parchment);
-  color: var(--color-text-dark-primary);
-}
-
 .theme-light .journal-entry-page .editor.prosemirror {
   font-size: 16px;
-  color: var(--color-text-light-primary);
-  background: var(--parchment);
 }
 
 .prosemirror menu,
@@ -1901,6 +1818,164 @@ a.content-link i.fa-book-open {
   display: none;
 }
 
+:root {
+  --ars-ink: light-dark(#2b2017, #d8d1c8);
+  --ars-ink-soft: light-dark(#5f4f3d, #a89ea6);
+  --ars-rubric: light-dark(#9a2117, #f08f78);
+  --ars-azure: light-dark(#1c4486, #a6c0f5);
+  --ars-gold: light-dark(#98701a, #e2bf69);
+  --ars-rule: light-dark(rgb(74 48 22 / 0.28), rgb(226 191 105 / 0.24));
+  --ars-wash: light-dark(rgb(152 112 26 / 0.09), rgb(226 191 105 / 0.07));
+  --ars-binding: light-dark(#2a1c14, #110c14);
+  --ars-vellum: light-dark(#eee2c5, #1c1420);
+
+  --ars-grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='3' seed='11' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .2 0 0 0 0 .12 0 0 0 0 .05 .26 0 0 0 -.07'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  --ars-ground:
+    radial-gradient(
+      90% 60% at 12% 0%,
+      light-dark(rgb(255 250 235 / 0.35), rgb(104 62 128 / 0.2)),
+      transparent 70%
+    ),
+    radial-gradient(
+      140% 110% at 50% 35%,
+      transparent 62%,
+      light-dark(rgb(112 74 28 / 0.16), rgb(6 3 9 / 0.5))
+    ),
+    var(--ars-grain), linear-gradient(var(--ars-vellum) 0 0);
+  --ars-leading: calc(1em + 0.375rem);
+}
+
+.journal-sheet {
+  --color-scrollbar: light-dark(#b89f73, #5a4560);
+  --color-scrollbar-track: transparent;
+  --scrollbar-thumb-hover: var(--ars-gold);
+  background: var(--ars-binding);
+  text-rendering: optimizeLegibility;
+
+  /* A page sheet's frame is itself .journal-entry-page; keep that rule's thin weight out of the title. */
+  .window-header .window-title {
+    font-weight: normal;
+  }
+
+  .window-content {
+    background: none;
+    color: var(--ars-ink);
+  }
+  &.journal-entry-page {
+    .window-content {
+      background: var(--ars-ground);
+    }
+    .journal-header :is(.title, select) {
+      border-color: var(--ars-rule);
+      background: var(--ars-wash);
+      color: var(--ars-ink);
+    }
+  }
+}
+
+.journal-sheet.journal-entry {
+  .journal-sidebar {
+    background:
+      linear-gradient(light-dark(rgb(92 60 20 / 0.13), rgb(0 0 0 / 0.3)) 0 0), var(--ars-ground);
+    color: var(--ars-ink);
+
+    button {
+      --button-text-color: var(--ars-ink);
+      --button-border-color: var(--ars-rule);
+      --button-hover-border-color: var(--ars-gold);
+      --button-hover-text-color: var(--ars-rubric);
+      --button-hover-background-color: var(--ars-wash);
+    }
+
+    input {
+      --input-background-color: transparent;
+      --input-text-color: var(--ars-ink);
+      --input-placeholder-color: var(--ars-ink-soft);
+      --input-focus-outline-color: var(--ars-gold);
+    }
+
+    search {
+      background: none;
+      opacity: 1;
+      border-radius: 0;
+      margin: 0;
+      padding: 8px;
+      border-bottom: 1px solid var(--ars-rule);
+    }
+  }
+
+  &.application .journal-sidebar .toc {
+    li.page,
+    li.category {
+      border-top: 0;
+      border-bottom: 1px solid var(--ars-rule);
+    }
+
+    li.category strong {
+      color: var(--ars-rubric);
+      font-family: var(--font-header);
+      text-transform: none;
+      letter-spacing: 0;
+    }
+
+    .page-heading {
+      .page-number,
+      .page-index {
+        color: var(--ars-rubric);
+        font-variant-numeric: oldstyle-nums;
+      }
+
+      :is(.page-number, .page-index, .page-title):hover {
+        color: var(--ars-rubric);
+        text-shadow: none;
+      }
+    }
+
+    li.level1 > .page-heading .page-title {
+      font-family: var(--font-header);
+      font-size: 1.1rem;
+    }
+
+    li.page.active {
+      box-shadow: inset 3px 0 0 var(--ars-gold);
+      background: var(--ars-wash);
+
+      > .page-heading .page-title {
+        color: var(--ars-rubric);
+      }
+    }
+
+    .heading-link {
+      color: var(--ars-ink-soft);
+
+      &:hover {
+        color: var(--ars-rubric);
+        text-shadow: none;
+      }
+    }
+  }
+
+  .journal-entry-content {
+    background: var(--ars-ground);
+    color: var(--ars-ink);
+    border: 0;
+    border-inline-start: 1px solid var(--ars-rule);
+    border-radius: 0;
+  }
+
+  .journal-header .title {
+    height: auto;
+    padding: 0.4rem 0 0.3rem;
+    background: none;
+    border: 0;
+    border-bottom: 3px double var(--ars-gold);
+    border-radius: 0;
+    color: var(--ars-ink);
+    opacity: 1;
+    line-height: 1.2;
+  }
+}
+
 /* .compendium-directory h1 {
   font-family: var(--font-header);
   font-size: 18pt;
@@ -1935,7 +2010,8 @@ prose-mirror menu button,
 .arm5e .window-content button {
   font-family: var(--font-header);
   font-size: 13pt;
-  background-image: radial-gradient(ellipse, rgba(255, 255, 255, 0.7), rgba(181, 179, 164, 0.2)),
+  background-image:
+    radial-gradient(ellipse, rgba(255, 255, 255, 0.7), rgba(181, 179, 164, 0.2)),
     url("../assets/buttons/light-brown-leather.webp");
   /* background-size: 100% 100%, 200% 200%;
   background-position: 0 0, var(--bg-pos-x, 0%) var(--bg-pos-y, 0%);
@@ -1945,7 +2021,9 @@ prose-mirror menu button,
   border-style: groove;
   border-color: rgb(69, 50, 2);
   border-radius: var(--radius-md);
-  box-shadow: 0 0 5px var(--arm5e-c-beige), 2px 2px 4px rgba(0, 0, 0, 0.4);
+  box-shadow:
+    0 0 5px var(--arm5e-c-beige),
+    2px 2px 4px rgba(0, 0, 0, 0.4);
 
   color: var(--arm5e-c-black);
   padding: 5px;
@@ -2005,7 +2083,9 @@ prose-mirror menu button,
 }
 
 .arm5e button:not(:disabled):hover {
-  box-shadow: 0 0 10px black, 2px 2px 6px rgba(0, 0, 0, 0.6);
+  box-shadow:
+    0 0 10px black,
+    2px 2px 6px rgba(0, 0, 0, 0.6);
 }
 .arm5e .astrolab.button:not(:disabled):hover,
 .arm5e-confirm button.dialog-button:not(:disabled):hover,
@@ -3953,4 +4033,247 @@ li.roll.stressdie.d10.exploded.min {
 .ars-pause {
   animation-duration: 20s;
   opacity: 0.6;
+}
+
+.journal-entry-page {
+  --table-background-color: transparent;
+  --table-header-bg-color: var(--ars-wash);
+  --table-header-border-color: var(--ars-rule);
+  --table-row-color-even: var(--ars-wash);
+  --table-row-color-odd: transparent;
+  color: var(--ars-ink);
+
+  .editor.prosemirror {
+    background: none;
+    color: var(--ars-ink);
+  }
+}
+
+.journal-page-header :is(h1, h2, h3, h4, h5, h6) {
+  margin: 0.5rem 0 0.9rem;
+  padding-bottom: 0.15em;
+  border-bottom: 1px solid var(--ars-gold);
+  color: var(--ars-ink);
+  font-family: var(--font-header);
+  font-size: 1.9rem;
+  line-height: 1.15;
+  text-wrap: balance;
+}
+.journal-page-header h1 {
+  border-bottom: 3px double var(--ars-gold);
+  font-size: 2.4rem;
+}
+.journal-page-header :is(h3, h4, h5, h6) {
+  font-size: 1.55rem;
+}
+
+:where(.journal-page-content:not(prose-mirror), .journal-page-content .editor-content) {
+  color: var(--ars-ink);
+  font-family: var(--font-book);
+  font-size: 0.875rem;
+  font-weight: 400;
+  line-height: var(--ars-leading);
+  overflow-wrap: break-word;
+
+  ::selection {
+    background: color-mix(in srgb, var(--ars-gold) 38%, transparent);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--ars-gold);
+    outline-offset: 2px;
+  }
+
+  p {
+    margin: 0 0 0.6em;
+    font-size: 1em;
+    line-height: var(--ars-leading);
+    text-wrap: pretty;
+  }
+
+  :is(strong, b, th) {
+    font-family: var(--font-book-bold);
+    font-weight: 700;
+  }
+
+  :is(h1, h2, h3, h4, h5, h6) {
+    margin: 1.1em 0 0.25em;
+    border: 0;
+    color: var(--ars-ink);
+    font-family: var(--font-header);
+    font-weight: 400;
+    line-height: var(--ars-leading);
+    text-wrap: balance;
+  }
+  > :is(h1, h2, h3, h4, h5, h6):first-child {
+    margin-top: 0;
+  }
+
+  h1 {
+    padding-bottom: 0.1em;
+    border-bottom: 3px double var(--ars-gold);
+    font-size: 2em;
+  }
+  h2 {
+    color: var(--ars-rubric);
+    font-size: 1.66em;
+  }
+  h3 {
+    font-size: 1.37em;
+
+    &::before {
+      content: "\00b6";
+      margin-inline-end: 0.3em;
+      color: var(--ars-azure);
+      font-family: var(--font-book);
+      font-size: 0.8em;
+    }
+    &:nth-of-type(odd)::before {
+      color: var(--ars-rubric);
+    }
+  }
+  :is(h4, h5, h6) {
+    font-size: 1.23em;
+
+    &::first-letter {
+      color: var(--ars-rubric);
+    }
+  }
+
+  a {
+    color: var(--ars-azure);
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.17em;
+    text-decoration-color: color-mix(in srgb, currentColor 40%, transparent);
+
+    &:hover {
+      text-decoration-color: currentColor;
+      text-shadow: none;
+    }
+  }
+  a.content-link {
+    white-space: normal;
+    word-break: normal;
+    color: var(--ars-azure);
+    /* Restated from `a` above: the global a.content-link rule's text-decoration shorthand resets them. */
+    text-decoration-thickness: 1px;
+    text-decoration-color: color-mix(in srgb, currentColor 40%, transparent);
+
+    &:hover {
+      text-decoration-color: currentColor;
+    }
+
+    > i {
+      margin-inline-end: 0.3em;
+      color: var(--ars-gold);
+      font-size: 0.85em;
+    }
+
+    &.broken {
+      color: var(--ars-rubric);
+      text-decoration-style: dashed;
+    }
+  }
+  a.inline-roll {
+    padding: 0.05em 0.45em;
+    border: 1px solid var(--ars-gold);
+    border-radius: 2px;
+    background: var(--ars-wash);
+    color: var(--ars-ink);
+    text-decoration: none;
+
+    &:hover {
+      background: color-mix(in srgb, var(--ars-gold) 24%, transparent);
+    }
+  }
+
+  :is(ul, ol) {
+    margin: 0 0 0.65em;
+    padding-inline-start: 1.4em;
+  }
+  li {
+    margin: 0.15em 0;
+    line-height: var(--ars-leading);
+    text-wrap: pretty;
+
+    &::marker {
+      color: var(--ars-rubric);
+    }
+    > p:last-child {
+      margin-bottom: 0;
+    }
+  }
+
+  blockquote {
+    margin: 0.9em 0;
+    padding: 0.1em 0 0.1em 1em;
+    border: 0;
+    border-inline-start: 2px solid var(--ars-gold);
+    color: var(--ars-ink-soft);
+    font-style: italic;
+
+    > :last-child {
+      margin-bottom: 0;
+    }
+  }
+
+  code {
+    display: inline;
+    margin: 0;
+    padding: 0.05em 0.3em;
+    border-radius: 2px;
+    background: var(--ars-wash);
+    color: inherit;
+    font-size: 0.88em;
+  }
+  pre > code {
+    display: block;
+    padding: 0.5em 0.7em;
+  }
+
+  hr {
+    width: 40%;
+    height: 0;
+    margin: 1.4em auto;
+    border: 0;
+    border-top: 3px double var(--ars-gold);
+    background: none;
+  }
+
+  table {
+    margin: 0.8em 0 1.3em;
+    overflow: visible;
+    border-top: 3px double var(--ars-gold);
+    border-bottom: 1px solid var(--ars-gold);
+    background: none;
+    font-size: 0.94em;
+    line-height: 1.35;
+  }
+  table :is(thead, tfoot) {
+    border: 0;
+    background: none;
+    color: var(--ars-rubric);
+  }
+  th {
+    padding: 0.4em 0.7em 0.3em;
+    border-bottom: 1px solid var(--ars-rubric);
+    text-align: start;
+    vertical-align: bottom;
+  }
+  td {
+    padding: 0.38em 0.7em;
+    vertical-align: top;
+  }
+  tbody tr {
+    border-bottom: 1px solid var(--ars-rule);
+    background: none;
+
+    &:last-child {
+      border-bottom: 0;
+    }
+    &:hover {
+      background: var(--ars-wash);
+    }
+  }
 }
